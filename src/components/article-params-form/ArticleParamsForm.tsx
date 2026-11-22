@@ -30,7 +30,7 @@ export const ArticleParamsForm = ({
   const [formState, setFormState] = useState<ArticleStateType>(defaultArticleState);
   const rootRef = useRef<HTMLDivElement>(null);
 
-  useEffect((): (() => void) => {
+  useEffect(() => {
     if (!isFormOpen) return;
 
     const handleClickOutside = (event: MouseEvent): void => {
